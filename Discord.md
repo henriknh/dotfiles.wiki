@@ -1,5 +1,7 @@
 Add keys from PKBUILD when libc++ and libc++abi give error that they are not verified when installing.
 
+`gpg --recv-keys <KEYID - See 'validpgpkeys' array in PKGBUILD> `
+
 Example from libc++ PKBUILD:
 ```
 validpgpkeys=(# Tom Stellard <tom@stellard.net> (.1 releases)
